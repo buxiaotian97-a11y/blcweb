@@ -6,7 +6,7 @@ html, body{
 }
 
 body{
-  background: url("/images/bg-eden.png") center / contain no-repeat;
+  background: url("/images/bg-eden.png") center / cover no-repeat;
   color: #fff;
 
   min-height: 100vh;
@@ -20,7 +20,7 @@ body{
 .page{
   width: min(720px, 92vw);
   display: grid;
-  gap: 14px;              /* 各ブロック間の距離 */
+  gap: 14px;            
   justify-items: center;
   z-index: 1;
 }
