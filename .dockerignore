@@ -1,0 +1,11 @@
+.git
+.settings
+.project
+.classpath
+.DS_Store
+
+target/
+Wallet_*/
+*.key
+*.pem
+.env

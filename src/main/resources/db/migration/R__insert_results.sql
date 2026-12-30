@@ -1,6 +1,5 @@
-DELETE FROM results;
-
-INSERT INTO results (min_score, max_score, message) VALUES
+INSERT INTO results (min_score, max_score, message)
+VALUES
 (-50, -50, 'いまは学ぶ季節。\n焦らず、好奇心に投資しよう。今日の一歩が数年後の武器になる。\n遊びも忘れず楽しもう！'),
 (-100, -100, '命を育ててるあんたは、ほんとにすごいよ。\n自分に誇りを持ちな！その経験は、必ずこの先の糧になる。'),
 (-150, -150, '誰にも見えないところで、毎日ちゃんと回してる。\n家を守るって、立派な仕事だよ。胸張っていい。\n専業主婦モードの診断もあるから暇な時間にやってみ。'),
@@ -23,4 +22,4 @@ INSERT INTO results (min_score, max_score, message) VALUES
 (10000, 10000, 'ほんとに……？\nここに辿り着く人はいない予定だったんだけど。\nとりあえず、たどり着いたあなたに言えることは一つ。\n――逃げろ。')
 AS new
 ON DUPLICATE KEY UPDATE
-  message = VALUES(message);
+  message = new.message;
